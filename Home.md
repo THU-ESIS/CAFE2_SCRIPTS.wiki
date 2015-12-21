@@ -3,7 +3,9 @@ This document is written by [Hao Xu](https://www.researchgate.net/profile/Hao_Xu
 The authors of CAFE include [Yuqi Bai](http://yuqibai.net), [Hao Xu](https://www.researchgate.net/profile/Hao_Xu31), Ke Yan, Chang Xiao, Sha Li etc.    
 If you have any questions about CAFE, please send email to us.    
 Email:xuhao13@mails.tsinghua.edu.cn      
-Address:Center for Earth System Science,Tsinghua University,Beijing,China
+Address:Center for Earth System Science,Tsinghua University,Beijing,China      
+CAFE includes THREE Repositories: [CAFE_NODE](https://github.com/THU-EarthInformationScienceLab/CAFE_NODE),[CAFE_SCRIPTS](https://github.com/THU-EarthInformationScienceLab/CAFE_SCRIPTS) and [CAFE_PORTAL](https://github.com/THU-EarthInformationScienceLab/CAFE_PORTAL)
+
 
 ##Introduction
 Environmental science study has experienced considerable revolutions in recent years due to significant advances in high performance computing, storage and networking technologies.To assist scientists to work efﬁciently with distributed datasets, and to allow them to focus their efforts on their research rather than prepare data and write repetitive analytic scripts, we propose Collaborative Analysis Framework for Environmental data (CAFE), a Java-based distributed framework. We provide a server-side package to be installed on each data node and a web user interface package configured for accessing of end users. Multiple data nodes could collaborate with each other to fulfil concurrent multi-node data analysis work. Scientists can discover their interested data, submit analytic tasks and retrieve analysis results from the web user interface. CAFE aims to make scientists easily discover and analyze distributed data from multiple sources as if they are using data stored in a local centralized archive and provide extensible solutions for analytic method sharing.
